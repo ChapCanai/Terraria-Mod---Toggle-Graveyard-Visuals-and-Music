@@ -1,0 +1,3 @@
+displayName = Toggle Graveyard Visuals and Music
+author = YeohKK
+version = 1.0

@@ -1,0 +1,2 @@
+Graveyard biome still exists; only toggles the greyscale effect and music.
+

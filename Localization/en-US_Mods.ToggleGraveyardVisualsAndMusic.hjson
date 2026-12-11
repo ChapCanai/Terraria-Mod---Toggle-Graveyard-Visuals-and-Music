@@ -1,0 +1,15 @@
+Configs: {
+	Config: {
+		DisplayName: Config
+
+		ToggleVisuals: {
+			Label: Toggle Visuals
+			Tooltip: ""
+		}
+
+		ToggleMusic: {
+			Label: Toggle Music
+			Tooltip: ""
+		}
+	}
+}

@@ -1,2 +1,3 @@
 Graveyard biome still exists; only toggles the greyscale effect and music.
+The config can toggle them individually.
 
